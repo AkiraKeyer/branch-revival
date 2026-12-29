@@ -6,14 +6,16 @@
 
 这是给 Codex 等能看视频帧、读写文件并运行命令的智能体使用的 Skill。你提供一条实拍，智能体负责量手势、跟踪镜头、在 Blender 里建模、用 Cycles 渲染，再把枝叶和投影合回你的桌面。上图是拍摄构图示意。
 
-[**下载可安装的 ZIP**](https://github.com/KyrieAI-Lab/branch-revival/releases/latest/download/branch-revival.zip)　·　[版本记录](https://github.com/KyrieAI-Lab/branch-revival/releases)　·　[制作原理](#它怎样把树枝放到桌上)
+这是基于 [KyrieAI-Lab/branch-revival](https://github.com/KyrieAI-Lab/branch-revival) 的修改版，渲染端同时支持 **Blender 4.5 LTS** 和 **Blender 5.3**。
+
+[制作原理](#它怎样把树枝放到桌上)
 
 ## 第一步　装好 Skill
 
 把下面这句话发给 Codex。
 
 ```text
-请用 $skill-installer 安装 https://github.com/KyrieAI-Lab/branch-revival/tree/main/skills/branch-revival
+请用 $skill-installer 安装 https://github.com/AkiraKeyer/branch-revival/tree/main/skills/branch-revival
 ```
 
 也可以解压上方的安装包，把里面的 `branch-revival` 文件夹放进 `$CODEX_HOME/skills/`，默认位置是 `~/.codex/skills/`。放好后应能直接找到 `skills/branch-revival/SKILL.md`。下一轮对话即可调用。
@@ -45,7 +47,7 @@
 拍摄者只需提供实拍。执行制作的电脑或已授权的渲染端还需要下列工具。可以让智能体先检查环境。
 
 - Python 3.10+ 和 [依赖列表](skills/branch-revival/requirements.txt)，FFmpeg 与 ffprobe。HLG 或 PQ 还需 zscale 和 tonemap。工作目录要能存放 283 张中间底片和分层渲染文件。
-- 渲染端使用 **Blender 4.5 LTS**。默认选择 NVIDIA OptiX 或 CUDA，CPU 模式需明确指定。安装包不含 Blender、显卡或云额度。
+- 渲染端使用 **Blender 4.5 LTS** 或 **Blender 5.3**。默认选择 NVIDIA OptiX 或 CUDA，CPU 模式需明确指定。安装包不含 Blender、显卡或云额度。
 - 可以全部在本机完成。使用自己的远程渲染端时，原视频可以留在本机，远端只需场景脚本与数值标定文件。随包脚本不登录、不申请或释放云卡。
 
 手指挡住落点、手机剧烈摇晃、纸角长时间出画、强烈反光或大幅变焦都会增加返修。智能体需要实际审看原速小样，必要时修正追踪和手部遮罩。
@@ -76,4 +78,4 @@ python tests/check_movie.py
 
 ## 许可
 
-[MIT](LICENSE) · KyrieAI-Lab。仓库提供原创场景脚本、制作流程和测试代码。请使用自己拍摄或有权使用的素材。
+[MIT](LICENSE) · 原作 KyrieAI-Lab。本仓库保留原许可，并加入 Blender 5.3 合成器适配。请使用自己拍摄或有权使用的素材。

@@ -52,6 +52,14 @@ def filehash(path):
     return h.hexdigest()
 
 
+def blender_can_render(version_line):
+    match = re.search(r"\bBlender (\d+)\.(\d+)\.", version_line)
+    if not match:
+        return False
+    major, minor = int(match.group(1)), int(match.group(2))
+    return (major, minor) == (4, 5) or major >= 5
+
+
 def try_blender(path=None):
     value = path or os.environ.get("BLENDER") or "blender"
     found = shutil.which(str(value))
@@ -104,9 +112,9 @@ def check_tools(args):
     if exe:
         version = sp.check_output([exe, "--version"]).decode(errors="replace").splitlines()[0]
         print(version, exe)
-        if not re.search(r"\bBlender 4\.5\.", version):
+        if not blender_can_render(version):
             print(
-                "For rendering use Blender 4.5 LTS. Other versions can only be used to test geometry."
+                "For rendering use Blender 4.5 LTS or 5.3. Other versions can only be used to test geometry."
             )
     else:
         print(
@@ -468,9 +476,9 @@ def blender_command(args, work, tail):
         )
     if tail[0] != "check":
         version = sp.check_output([exe, "--version"]).decode(errors="replace").splitlines()[0]
-        if not re.search(r"\bBlender 4\.5\.", version):
+        if not blender_can_render(version):
             raise RuntimeError(
-                "Use Blender 4.5 LTS on the Cycles host for the shadow catcher compositor. Got "
+                "Use Blender 4.5 LTS or 5.3 on the Cycles host for the shadow catcher compositor. Got "
                 + version
             )
     return [

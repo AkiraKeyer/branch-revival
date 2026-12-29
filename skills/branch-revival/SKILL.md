@@ -20,7 +20,7 @@ license: MIT
 
 以下命令从 Skill 的安装目录运行。将 `WORK` 换成全新的可写外部目录，`VIDEO` 换成实拍的实际路径，路径均加引号。脚本不联网。确保工作区、原始素材和安装目录分开。
 
-1. 运行 `python scripts/revive.py doctor`。检查 Python 3.10+、当前环境下的 `requirements.txt` 依赖、FFmpeg、ffprobe 和可读写的 OpenEXR。渲染端用 Blender 4.5 LTS 的 Cycles。缺件时按 [执行与恢复](references/production.md) 处理。未经允许不提交计费任务、不上传素材、不结束云会话。
+1. 运行 `python scripts/revive.py doctor`。检查 Python 3.10+、当前环境下的 `requirements.txt` 依赖、FFmpeg、ffprobe 和可读写的 OpenEXR。渲染端用 Blender 4.5 LTS 或 5.3 的 Cycles。缺件时按 [执行与恢复](references/production.md) 处理。未经允许不提交计费任务、不上传素材、不结束云会话。
 2. 用 ffprobe 检查实际时长、画幅、旋转和色彩。选择连续的 9.43 秒，尽量留全手势。短片不足、竖屏裁切会切断手或枝梢时，先看能否换起点或调整构图。若确实丢失关键画面，说明缺口并询问。禁止硬拉伸、循环动作或把低清输入说成真 4K。
 3. 执行以下命令。`--start` 是原片里的秒数。看 `boards/overview.jpg` 选入画、落下、收手、第二次接近、折返、停稳的瞬间。第二和第三条用本次帧号替换示例。量取图像时必须能实际看见用户的画面。
 

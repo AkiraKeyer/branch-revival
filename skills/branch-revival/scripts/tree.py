@@ -42,8 +42,9 @@ def reset():
  sc.unit_settings.system='METRIC';sc.unit_settings.scale_length=0.10
  sc.render.fps=30;sc.frame_start=1;sc.frame_end=283;sc.world=bpy.data.worlds.new("Studio sky · diffuse office")
  sc.world.use_nodes=True
- sc.world.node_tree.nodes['Background'].inputs['Color'].default_value=(.81,.86,.96,1)
- sc.world.node_tree.nodes['Background'].inputs['Strength'].default_value=.235
+ bg=next(n for n in sc.world.node_tree.nodes if n.type=='BACKGROUND')
+ bg.inputs['Color'].default_value=(.81,.86,.96,1)
+ bg.inputs['Strength'].default_value=.235
  return sc
 sc=reset()
 def folder(label):
@@ -312,6 +313,8 @@ def position(frame):
 def stage_render():
  r=sc.render;r.resolution_x=3840;r.resolution_y=2160;r.resolution_percentage=100
  r.engine='CYCLES';r.film_transparent=True;r.use_compositing=False;r.use_sequencer=False
+ if hasattr(r.image_settings,'media_type'):
+  r.image_settings.media_type='IMAGE'
  r.image_settings.file_format='OPEN_EXR';r.image_settings.color_mode='RGBA';r.image_settings.color_depth='16';r.image_settings.exr_codec='ZIP'
  cy=sc.cycles;cy.device='GPU';cy.samples=128;cy.use_denoising=True;cy.use_adaptive_sampling=True;cy.adaptive_threshold=.015;cy.adaptive_min_samples=12
  cy.max_bounces=6;cy.diffuse_bounces=3;cy.glossy_bounces=3;cy.transmission_bounces=4;cy.transparent_max_bounces=8;cy.caustics_reflective=False;cy.caustics_refractive=False;cy.sample_clamp_indirect=4.
@@ -916,6 +919,33 @@ def poses(f,mb=True):
    o.cycles.use_deform_motion=True
  sc.frame_set(f+1);bpy.context.view_layer.update()
 
+def compositor_tree():
+ # Blender 5.3 uses an effects stack; 5.0-5.2 use compositing_node_group;
+ # 4.5 still exposes the old scene compositor node tree.
+ if hasattr(sc,'compositor_effects'):
+  nt=bpy.data.node_groups.new('Shadow Catcher Split','CompositorNodeTree')
+  if not any(getattr(s,'in_out',None)=='OUTPUT' for s in nt.interface.items_tree):
+   nt.interface.new_socket('Image',in_out='OUTPUT',socket_type='NodeSocketColor')
+  effect=sc.compositor_effects[0] if sc.compositor_effects else sc.compositor_effects.new('Shadow Catcher Split')
+  effect.node_group=nt
+  if hasattr(effect,'enable_for_render'):
+   effect.enable_for_render=True
+  return nt
+ if hasattr(sc,'compositing_node_group'):
+  nt=bpy.data.node_groups.new('Shadow Catcher Split','CompositorNodeTree')
+  if not any(getattr(s,'in_out',None)=='OUTPUT' for s in nt.interface.items_tree):
+   nt.interface.new_socket('Image',in_out='OUTPUT',socket_type='NodeSocketColor')
+  sc.compositing_node_group=nt
+  return nt
+ sc.use_nodes=True
+ return sc.node_tree
+def file_output_socket(node):
+ for sock in node.inputs:
+  if sock.identifier!='__extend__' and sock.name!='':
+   return sock
+  if sock.identifier!='__extend__':
+   return sock
+ raise RuntimeError('File Output node has no writable input')
 def split_catcher(out):
  # Let Cycles solve the light transfer on the paper independently of
  # the front RGBA coverage, retaining reflected green and warm bounce.
@@ -923,18 +953,32 @@ def split_catcher(out):
  vl.cycles.use_pass_shadow_catcher=True
  vl.update_render_passes()
  sc.render.use_compositing=True
- sc.use_nodes=True
- nt=sc.node_tree
+ nt=compositor_tree()
  nt.nodes.clear()
  layer=nt.nodes.new('CompositorNodeRLayers')
  layer.layer=vl.name
  print('LIGHT_LAYERS',[(x.name,x.enabled) for x in layer.outputs if x.enabled],flush=True)
- comp=nt.nodes.new('CompositorNodeComposite')
- nt.links.new(layer.outputs['Image'],comp.inputs['Image'])
+ try:
+  comp=nt.nodes.new('CompositorNodeComposite')
+  nt.links.new(layer.outputs['Image'],comp.inputs['Image'])
+ except RuntimeError:
+  group_out=nt.nodes.new('NodeGroupOutput')
+  nt.links.new(layer.outputs['Image'],group_out.inputs[0])
  sh=nt.nodes.new('CompositorNodeOutputFile')
- sh.base_path=str(out);sh.format.file_format='OPEN_EXR';sh.format.color_depth='16';sh.format.color_mode='RGB';sh.format.exr_codec='ZIP'
- sh.file_slots[0].path='paper_####'
- nt.links.new(layer.outputs['Shadow Catcher'],sh.inputs[0])
+ if hasattr(sh.format,'media_type'):
+  sh.format.media_type='IMAGE'
+ sh.format.file_format='OPEN_EXR';sh.format.color_depth='16';sh.format.color_mode='RGB';sh.format.exr_codec='ZIP'
+ if hasattr(sh,'directory'):
+  # 5.x concatenates file_name and the item name, so keep the item name empty
+  # to preserve the 4.5 paper_####.exr filenames expected by the renderer.
+  sh.directory=str(out);sh.file_name='paper_####'
+  if not sh.file_output_items:
+   sh.file_output_items.new('RGBA','')
+  nt.links.new(layer.outputs['Shadow Catcher'],file_output_socket(sh))
+ else:
+  sh.base_path=str(out)
+  sh.file_slots[0].path='paper_####'
+  nt.links.new(layer.outputs['Shadow Catcher'],sh.inputs[0])
  return sh
 def action():
  args=A[1:] or ['check']

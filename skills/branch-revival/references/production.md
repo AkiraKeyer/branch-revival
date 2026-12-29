@@ -7,7 +7,7 @@
 - Python 3.10+ 负责选帧、跟踪、合成和调度。优先复用已满足依赖的环境；需要时在工作区外部或工作目录中新建虚拟环境，按授权安装 `python -m pip install -r requirements.txt`。不要改 Blender 内置 Python。
 - 要有 ffmpeg、ffprobe、PNG 和 libx264。HLG 或 PQ 输入还需要 zscale 和 tonemap。`doctor` 会试读写 OpenEXR。未标或标错色彩的素材要先核实。HDR 在拆帧前统一映射到 BT.709 SDR，先验肤色和纸白，避免二次转换。
 - 预估磁盘空间时保留底片、双通道和合成帧。可先用 5 帧估算实际消耗。1080p 也会先解出 4K 中间底片。输入片长至少 283 帧，拍足 10 秒以上更易选择动作。
-- 渲染端采用 Blender **4.5 LTS**。脚本使用此版合成器接口。其他版本即使网格检查通过，也不代表投影渲染可用。`BLENDER` 可指向可执行文件。也可给 `doctor`、`check`、`proof`、`preview`、`render` 加 `--blender "完整路径"`。
+- 渲染端采用 Blender **4.5 LTS** 或 **5.3**。脚本会按版本选择合成器接口。`BLENDER` 可指向可执行文件。也可给 `doctor`、`check`、`proof`、`preview`、`render` 加 `--blender "完整路径"`。
 - 默认寻找 NVIDIA OptiX，其次 CUDA。没有就停下来报告。已同意 CPU 长任务时在渲染命令加 `--device cpu`，不会自动切换 CPU。当前脚本不选择 Metal、HIP 或 oneAPI 设备。
 - 第一次收到实拍时按 [定位与手势](calibration.md) 生成并核对 `capture.json`。如中途退出但 `raw/000.png` 到 `raw/282.png` 已经齐备，运行 `python scripts/revive.py inspect "WORK"` 重建总览。切换片源或时间段时另开工作目录。
 
