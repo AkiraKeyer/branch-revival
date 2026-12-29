@@ -1,0 +1,6 @@
+interface:
+  display_name: "枯木逢春"
+  short_description: "拍一段桌面和手势，让 AI 用 Blender 把枯枝、苔藓和蕨叶带进实拍"
+  default_prompt: "请用 $branch-revival 把我拍的桌面和手势做成枯木逢春短片。还没发实拍时先告诉我怎么拍，收到后请完成定位、建模、渲染和合成。"
+policy:
+  allow_implicit_invocation: true

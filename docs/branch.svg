@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="410" viewBox="0 0 1280 410" role="img" aria-labelledby="title desc">
+  <title id="title">Branch Revival</title>
+  <desc id="desc">Illustration of ferns and moss growing from a dry branch on a sheet of paper.</desc>
+  <defs>
+    <g id="l">
+      <path d="M0 1Q-13-16 1-39C2-27 15-18 0 1Z"/>
+      <path d="M0-2Q2-16 1-32L-1-14Z" fill="#eaff9e" opacity=".57"/>
+    </g>
+    <g id="fern">
+      <path d="M0 0 Q-2-76-17-128" fill="none" stroke="#6c8c36" stroke-width="2.1"/>
+    <use xlink:href="#l" transform="translate(0 -7) rotate(-76) scale(-0.48 0.71)" />
+    <use xlink:href="#l" transform="translate(0 -10.6) rotate(76) scale(0.48 0.72)" />
+    <use xlink:href="#l" transform="translate(-0.1 -16.62) rotate(-73.08) scale(-0.63 0.92)" />
+    <use xlink:href="#l" transform="translate(-0.1 -20.22) rotate(73.08) scale(0.63 0.9)" />
+    <use xlink:href="#l" transform="translate(-0.4 -26.23) rotate(-70.15) scale(-0.75 1.05)" />
+    <use xlink:href="#l" transform="translate(-0.4 -29.83) rotate(70.15) scale(0.75 1.04)" />
+    <use xlink:href="#l" transform="translate(-0.91 -35.85) rotate(-67.23) scale(-0.85 1.28)" />
+    <use xlink:href="#l" transform="translate(-0.91 -39.45) rotate(67.23) scale(0.85 1.12)" />
+    <use xlink:href="#l" transform="translate(-1.61 -45.46) rotate(-64.31) scale(-0.92 1.4)" />
+    <use xlink:href="#l" transform="translate(-1.61 -49.06) rotate(64.31) scale(0.92 1.26)" />
+    <use xlink:href="#l" transform="translate(-2.51 -55.08) rotate(-61.38) scale(-0.95 1.38)" />
+    <use xlink:href="#l" transform="translate(-2.51 -58.68) rotate(61.38) scale(0.95 1.26)" />
+    <use xlink:href="#l" transform="translate(-3.62 -64.69) rotate(-58.46) scale(-0.95 1.32)" />
+    <use xlink:href="#l" transform="translate(-3.62 -68.29) rotate(58.46) scale(0.95 1.38)" />
+    <use xlink:href="#l" transform="translate(-4.93 -74.31) rotate(-55.54) scale(-0.9 1.26)" />
+    <use xlink:href="#l" transform="translate(-4.93 -77.91) rotate(55.54) scale(0.9 1.23)" />
+    <use xlink:href="#l" transform="translate(-6.44 -83.92) rotate(-52.62) scale(-0.82 1.24)" />
+    <use xlink:href="#l" transform="translate(-6.44 -87.52) rotate(52.62) scale(0.82 1.08)" />
+    <use xlink:href="#l" transform="translate(-8.15 -93.54) rotate(-49.69) scale(-0.71 1.06)" />
+    <use xlink:href="#l" transform="translate(-8.15 -97.14) rotate(49.69) scale(0.71 1.08)" />
+    <use xlink:href="#l" transform="translate(-10.06 -103.15) rotate(-46.77) scale(-0.58 0.77)" />
+    <use xlink:href="#l" transform="translate(-10.06 -106.75) rotate(46.77) scale(0.58 0.77)" />
+    <use xlink:href="#l" transform="translate(-12.17 -112.77) rotate(-43.85) scale(-0.43 0.65)" />
+    <use xlink:href="#l" transform="translate(-12.17 -116.37) rotate(43.85) scale(0.43 0.56)" />
+    <use xlink:href="#l" transform="translate(-14.49 -122.38) rotate(-40.92) scale(-0.27 0.42)" />
+    <use xlink:href="#l" transform="translate(-14.49 -125.98) rotate(40.92) scale(0.27 0.37)" />
+    <use xlink:href="#l" transform="translate(-17 -125) rotate(-19) scale(0.62 0.78)" />
+    </g>
+    <g id="tuft">
+    <use xlink:href="#l" transform="translate(13.44 11.54) rotate(28.64) scale(1.17 1.1)" fill="#8abb46" />
+    <use xlink:href="#l" transform="translate(11.25 -11.66) rotate(6.63) scale(0.95 0.85)" fill="#8abb46" />
+    <use xlink:href="#l" transform="translate(15.04 -3.93) rotate(38.72) scale(0.75 0.84)" fill="#296744" />
+    <use xlink:href="#l" transform="translate(23.59 7.75) rotate(63.42) scale(0.68 1.05)" fill="#bbd946" />
+    <use xlink:href="#l" transform="translate(9.98 5.25) rotate(22.69) scale(1.17 0.58)" fill="#345e36" />
+    <use xlink:href="#l" transform="translate(-6.21 11.41) rotate(-33.65) scale(1.49 0.92)" fill="#8abb46" />
+    <use xlink:href="#l" transform="translate(17.87 -2.63) rotate(35.64) scale(0.83 0.81)" fill="#345e36" />
+    <use xlink:href="#l" transform="translate(-4.31 14.22) rotate(-7.93) scale(1.33 1)" fill="#345e36" />
+    <use xlink:href="#l" transform="translate(-0.39 -2.22) rotate(8.4) scale(0.64 1.16)" fill="#345e36" />
+    <use xlink:href="#l" transform="translate(4.7 -5.25) rotate(20.71) scale(1.03 0.53)" fill="#296744" />
+    <use xlink:href="#l" transform="translate(-18.4 9.4) rotate(-37.05) scale(0.96 1.13)" fill="#345e36" />
+    <use xlink:href="#l" transform="translate(-5.19 12.81) rotate(-1.98) scale(0.74 0.58)" fill="#bbd946" />
+    <use xlink:href="#l" transform="translate(1.62 4.02) rotate(-9.73) scale(1 0.6)" fill="#549339" />
+    <use xlink:href="#l" transform="translate(-2.36 12.54) rotate(-16.03) scale(1.15 0.76)" fill="#549339" />
+    <use xlink:href="#l" transform="translate(-0.61 16.55) rotate(14.06) scale(1.33 1.22)" fill="#8abb46" />
+    </g>
+  </defs>
+  <path fill="#f5f2e5" d="M0 0h1280v410H0z"/>
+  <path d="M521 322l513-70 190 31-572 70z" fill="#d3d3b3" opacity=".46"/>
+  <path d="M405 289l520-90 279 54-548 99Z" fill="#fffef8"/>
+  <path d="M441 295l215 57 533-95" fill="none" stroke="#c9c6ac" stroke-width="1.2"/>
+  <g fill="#163f31" font-family="Times New Roman,serif" font-size="133">
+    <text x="60" y="165" textLength="400" lengthAdjust="spacingAndGlyphs" letter-spacing="-5">Branch</text>
+    <text x="57" y="277" textLength="395" lengthAdjust="spacingAndGlyphs" font-style="italic" letter-spacing="-5.5">Revival</text>
+  </g>
+  <circle cx="477" cy="265" r="11.5" fill="#ef6534"/>
+  <path d="M68 316h291" stroke="#8a9d85" fill="none"/>
+  <text x="70" y="355" font-family="Arial,sans-serif" font-size="18" letter-spacing="2.4" fill="#224636">BLENDER   /   CYCLES</text>
+  <path d="M516 305Q556 316 637 291T769 270L812 241 904 243Q980 233 1039 213T1150 209" fill="none" stroke="#9b9478" stroke-linecap="round" stroke-width="14" opacity=".21"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M519 296L560 306 608 292 632 282 653 284 673 272 706 266Q727 265 748 245L765 234 789 237 807 219 838 213 871 216 917 204 938 189 970 185 1004 167 1053 172 1119 158 1155 138 1192 135 1157 143 1121 164 1058 180 1014 178 973 197 943 201 925 216 868 229 838 227 814 231 797 250 767 248 749 265 719 277 693 286 671 290 649 305 633 302 598 317 564 326 514 316Z" fill="#5c442f" stroke="#473222" stroke-width="2"/>
+    <path d="M522 299L557 307 583 303 610 292 632 283 650 285 618 295 587 313 559 316M740 261l26-24 25 3 22-16-15 18-27 1Z" fill="#9e8058"/>
+    <path d="M569 322l34-10 34-16 13 2 23-13 20-6 M572 311l27-6 31-16 10 1 M713 273l32-17 21-15 M885 221l34-12 23-15 35-5" stroke="#32231b" stroke-width="2" fill="none"/>
+    <path d="M605 300l-9-35-25-16-5-32-12-16 16 14 6 31 15 7 5-23 23-17-19 20-3 24 9 10 11 30Z M705 275l-12 17 6 12 34 4 28 22-30-17-38-4-9-16 10-16Z M910 211l33 17 40-8 24 18-26-13-41 11-45-21Z M1102 166l21-37-2-25 11-28-6 32 3 26-16 31Z" fill="#55402f"/>
+    <ellipse cx="517" cy="306" rx="6" ry="10" fill="#bf996d" transform="rotate(14 517 306)" stroke="#473222" stroke-width="2"/>
+    <path d="M658 280Q642 229 615 203M753 252Q807 191 804 117 M987 189Q1036 127 1062 127M925 206Q921 158 892 127" fill="none" stroke="#617537" stroke-width="2.7"/>
+    <use xlink:href="#fern" transform="translate(654 273) rotate(-38) scale(0.66 0.66)" fill="#549339" />
+    <use xlink:href="#fern" transform="translate(683 275) rotate(-17) scale(1 1)" fill="#183f2e" />
+    <use xlink:href="#fern" transform="translate(703 270) rotate(24) scale(1.28 1.28)" fill="#296744" />
+    <use xlink:href="#fern" transform="translate(728 263) rotate(-40) scale(0.88 0.88)" fill="#8abb46" />
+    <use xlink:href="#fern" transform="translate(735 258) rotate(36) scale(1.03 1.03)" fill="#549339" />
+    <use xlink:href="#fern" transform="translate(783 238) rotate(27) scale(0.78 0.78)" fill="#183f2e" />
+    <use xlink:href="#fern" transform="translate(916 208) rotate(-24) scale(0.83 0.83)" fill="#296744" />
+    <use xlink:href="#fern" transform="translate(936 204) rotate(3) scale(1.03 1.03)" fill="#183f2e" />
+    <use xlink:href="#fern" transform="translate(966 192) rotate(38) scale(1.19 1.19)" fill="#549339" />
+    <use xlink:href="#fern" transform="translate(982 192) rotate(74) scale(0.67 0.67)" fill="#296744" />
+    <use xlink:href="#fern" transform="translate(1001 180) rotate(28) scale(0.91 0.91)" fill="#8abb46" />
+    <use xlink:href="#fern" transform="translate(1027 174) rotate(62) scale(0.67 0.67)" fill="#549339" />
+    <use xlink:href="#fern" transform="translate(699 275) rotate(112) scale(0.72 0.72)" fill="#296744" />
+    <use xlink:href="#fern" transform="translate(937 206) rotate(119) scale(0.68 0.68)" fill="#183f2e" />
+    <use xlink:href="#tuft" transform="translate(882.81 191.93) rotate(21.7) scale(0.66 0.66)" />
+    <use xlink:href="#tuft" transform="translate(958.32 191.16) rotate(-15.43) scale(0.44 0.44)" />
+    <use xlink:href="#tuft" transform="translate(753.08 218.17) rotate(-18.07) scale(0.53 0.53)" />
+    <use xlink:href="#tuft" transform="translate(814.35 228.49) rotate(-7.18) scale(0.57 0.57)" />
+    <use xlink:href="#tuft" transform="translate(726.79 227.42) rotate(11.76) scale(0.34 0.34)" />
+    <use xlink:href="#tuft" transform="translate(805.57 227.99) rotate(-21.37) scale(0.64 0.64)" />
+    <use xlink:href="#tuft" transform="translate(829.48 225.86) rotate(-7.25) scale(0.66 0.66)" />
+    <use xlink:href="#tuft" transform="translate(992.46 187.44) rotate(23.63) scale(0.66 0.66)" />
+    <use xlink:href="#tuft" transform="translate(1016.52 172.4) rotate(-22.79) scale(0.38 0.38)" />
+    <use xlink:href="#tuft" transform="translate(1007.66 178.74) rotate(-23.71) scale(0.42 0.42)" />
+    <use xlink:href="#tuft" transform="translate(846.01 217.84) rotate(33.4) scale(0.42 0.42)" />
+    <use xlink:href="#tuft" transform="translate(663.61 264.09) rotate(2.17) scale(0.53 0.53)" />
+    <use xlink:href="#tuft" transform="translate(955.32 190.54) rotate(-42.65) scale(0.6 0.6)" />
+    <use xlink:href="#tuft" transform="translate(704.91 242.77) rotate(2.53) scale(0.31 0.31)" />
+    <use xlink:href="#tuft" transform="translate(806.62 228.11) rotate(30.83) scale(0.57 0.57)" />
+    <use xlink:href="#tuft" transform="translate(845.6 218.1) rotate(-39.55) scale(0.6 0.6)" />
+    <use xlink:href="#tuft" transform="translate(808.01 228.26) rotate(0.85) scale(0.52 0.52)" />
+    <use xlink:href="#tuft" transform="translate(971 192.37) rotate(-40.79) scale(0.57 0.57)" />
+    <use xlink:href="#tuft" transform="translate(665.74 263.72) rotate(16.23) scale(0.67 0.67)" />
+    <use xlink:href="#tuft" transform="translate(851.67 214.12) rotate(10.29) scale(0.49 0.49)" />
+    <use xlink:href="#tuft" transform="translate(755.34 218.02) rotate(17.11) scale(0.46 0.46)" />
+    <use xlink:href="#tuft" transform="translate(669.67 262.81) rotate(-11.33) scale(0.55 0.55)" />
+    <use xlink:href="#tuft" transform="translate(1035.87 158.35) rotate(-24.11) scale(0.52 0.52)" />
+    <use xlink:href="#tuft" transform="translate(936.02 185.27) rotate(31.51) scale(0.29 0.29)" />
+    <use xlink:href="#tuft" transform="translate(643 282) rotate(-36) scale(0.88 0.88)" />
+    <use xlink:href="#tuft" transform="translate(667 283) rotate(-62) scale(1.14 1.14)" />
+    <use xlink:href="#tuft" transform="translate(696 264) rotate(-23) scale(1.17 1.17)" />
+    <use xlink:href="#tuft" transform="translate(735 252) rotate(20) scale(1.18 1.18)" />
+    <use xlink:href="#tuft" transform="translate(722 264) rotate(72) scale(0.87 0.87)" />
+    <use xlink:href="#tuft" transform="translate(751 251) rotate(85) scale(0.82 0.82)" />
+    <use xlink:href="#tuft" transform="translate(684 276) rotate(142) scale(0.71 0.71)" />
+    <use xlink:href="#tuft" transform="translate(805 217) rotate(27) scale(0.62 0.62)" />
+    <use xlink:href="#tuft" transform="translate(899 215) rotate(-58) scale(0.67 0.67)" />
+    <use xlink:href="#tuft" transform="translate(924 206) rotate(-3) scale(0.84 0.84)" />
+    <use xlink:href="#tuft" transform="translate(954 198) rotate(-22) scale(1.22 1.22)" />
+    <use xlink:href="#tuft" transform="translate(971 189) rotate(77) scale(0.91 0.91)" />
+    <use xlink:href="#tuft" transform="translate(998 181) rotate(47) scale(0.87 0.87)" />
+    <use xlink:href="#tuft" transform="translate(1010 177) rotate(77) scale(0.71 0.71)" />
+    <use xlink:href="#tuft" transform="translate(1024 172) rotate(106) scale(0.55 0.55)" />
+    <use xlink:href="#tuft" transform="translate(962 193) rotate(166) scale(0.71 0.71)" />
+    <use xlink:href="#tuft" transform="translate(652 277) rotate(-3) scale(0.52 0.52)" />
+    <use xlink:href="#tuft" transform="translate(1048 170) rotate(33) scale(0.51 0.51)" />
+  </g>
+</svg>
